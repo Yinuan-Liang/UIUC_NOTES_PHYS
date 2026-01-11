@@ -1,0 +1,6 @@
+PHYS325_ClassicalMechanics_I/Phys325_Yinuan_SP23.pdf filter=lfs diff=lfs merge=lfs -text
+PHYS326_ClassicalMechanics_II/Phys326_Yinuan_FA24.pdf filter=lfs diff=lfs merge=lfs -text
+PHYS427_Thermal_Statistical_Physics/Phys427_Yinuan_SP24.pdf filter=lfs diff=lfs merge=lfs -text
+PHYS435_Electromagnetic_Field_I/Phys435_Yinuan_FA23.pdf filter=lfs diff=lfs merge=lfs -text
+PHYS436_Electromagnetic_Field_II/Phys436_Yinuan_SP24.pdf filter=lfs diff=lfs merge=lfs -text
+PHYS485_Atomic_Phys_Quantum_Theory/Phys485_Yinuan.pdf filter=lfs diff=lfs merge=lfs -text
